@@ -19,7 +19,7 @@ $dsn = "mysql:host={$_ENV['HOST']}";
 $connect = new PDO($dsn, $_ENV['USER'], $_ENV['PASSWORD']);
 $connect->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
-$connect->exec("USE destiny_db");
+$connect->exec("USE {$_ENV['DB_NAME']}");
 
 session_start();
 
