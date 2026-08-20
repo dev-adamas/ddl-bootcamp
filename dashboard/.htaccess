@@ -1,0 +1,16 @@
+<IfModule mod_negotiation.c>
+ # prevent directory listing and multiviews;
+
+    Options -MultiViews -Indexes
+    
+    <IfModule mod_rewrite.c>
+        RewriteEngine On
+
+        RewriteCond %{FILE_NAME} !-f
+        RewriteCond %{FILE_NAME} !-d
+
+        RewriteRule . index.php [QSA,L]
+
+    </IfModule>
+
+</IfModule>
