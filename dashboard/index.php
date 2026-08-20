@@ -109,7 +109,7 @@ if($stmt->rowCount() > 0)
 
                     // print_r($path_segment);
 
-                    $resource = $path_segment[3] ?? 'overview';
+                    $resource = $path_segment[2] ?? 'overview';
 
                     // switch($resource)
                     // {
